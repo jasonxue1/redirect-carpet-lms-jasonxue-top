@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "carpet.lms.jasonxue.top"
+        }
+      ],
+      "destination": "https://carpet.lms.nm.cn/$1",
+      "permanent": true
+    }
+  ]
+}
